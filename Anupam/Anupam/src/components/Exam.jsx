@@ -9,7 +9,6 @@ export const Exam = () => {
         try {
             const response = await fetch(url);
             const result = await response.json();
-            // API returns { users: [...] } object
             setData(result.users || []);
         } catch (error) {
             console.error('Error fetching data:', error);
@@ -32,6 +31,7 @@ export const Exam = () => {
         });
     }
 
+    //hi
     return (
         <div>
             <input 
